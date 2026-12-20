@@ -1,0 +1,29 @@
+# Created by SGU New-PackageListings.ps1
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.12.0.schema.json
+
+PackageIdentifier: SolutionsGroupUnlimited.QueuePier
+PackageVersion: 1.2.12
+PackageLocale: en-US
+Publisher: 'Solutions Group Unlimited, LLC'
+PublisherUrl: https://www.solutionsgroupunlimited.com
+PublisherSupportUrl: https://boardwalkdesk.com/d/sgu
+PrivacyUrl: https://www.solutionsgroupunlimited.com/privacy
+Author: 'Solutions Group Unlimited, LLC'
+PackageName: 'QueuePier'
+PackageUrl: https://www.solutionsgroupunlimited.com/queuepier
+License: Proprietary
+LicenseUrl: https://www.solutionsgroupunlimited.com/license-terms
+Copyright: 'Copyright (c) Solutions Group Unlimited, LLC. All rights reserved.'
+ShortDescription: 'Find the dead-letter queues in your RabbitMQ cluster, see why each message died and replay them back safely. Free.'
+Description: 'QueuePier finds the dead-letter queues across a RabbitMQ cluster (by name and by dead-letter exchange settings), previews the failed messages with the reason each one died, and replays them back to the queue they died in, their original exchange or a custom target. It publishes with a broker confirm before it removes anything, exports to JSON Lines and deletes only after you type the queue name. Free; no licence and no trial.'
+Tags:
+- rabbitmq
+- dead-letter
+- dlq
+- message-queue
+- amqp
+- replay
+- devops
+- windows
+ManifestType: defaultLocale
+ManifestVersion: 1.12.0
